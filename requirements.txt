@@ -1,0 +1,6 @@
+streamlit>=1.40
+requests>=2.32
+numpy>=1.26
+python-dotenv>=1.0
+pypdf>=4.0
+duckduckgo-search>=6.0
